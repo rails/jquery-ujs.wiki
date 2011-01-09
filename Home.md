@@ -10,11 +10,13 @@ Documentation
 
 The presence of this attribute indicates that activating a link or submitting a form should be intercepted so the user can be presented a JavaScript `confirm()` dialog containing the text that is the value of the attribute. If the user chooses to cancel, the action doesn't take place.
 
+The attribute is also allowed on form submit buttons. This allows you to customize the warning message depending on the button which was activated. In this case, you should *not* also have "data-confirm" on the form itself.
+
 ### "data-disable-with": Automatic disabling of submit buttons in forms
 
     <input type="submit" value="Save" data-disable-with="Saving...">
 
-This attribute indicates that a submit button should get disabled while the form is submitting. This is to prevent accidental double-clicks from the user, which could result in duplicate HTTP requests that the backend may not detect as such. The value of the attribute is text that will become the new value of the button in its disabled state.
+This attribute indicates that a submit button or an input field should get disabled while the form is submitting. This is to prevent accidental double-clicks from the user, which could result in duplicate HTTP requests that the backend may not detect as such. The value of the attribute is text that will become the new value of the button in its disabled state.
 
 ### "data-method": Links that result in POST, PUT, or DELETE requests
 
