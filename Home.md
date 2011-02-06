@@ -12,6 +12,8 @@ The presence of this attribute indicates that activating a link or submitting a 
 
 The attribute is also allowed on form submit buttons. This allows you to customize the warning message depending on the button which was activated. In this case, you should *not* also have "data-confirm" on the form itself.
 
+The default confirmation uses a javascript confirm dialog, but you can customize it by listening to the `confirm` event, that is fired just before the confirmation window appears to the user. To cancel this default confirmation, make the confirm handler to return `false`.
+
 ### "data-disable-with": Automatic disabling of submit buttons in forms
 
     <input type="submit" value="Save" data-disable-with="Saving...">
