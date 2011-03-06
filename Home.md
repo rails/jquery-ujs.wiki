@@ -1,3 +1,5 @@
+[[https://github.com/rails/jquery-ujs/wiki/_pages]]
+
 Unobtrusive scripting support for jQuery
 ========================================
 
