@@ -12,6 +12,11 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
   </thead>
   <tbody>
     <tr>
+      <td><code>ajax:before</code></td>
+      <td></td>
+      <td>before the whole ajax business , aborts if stopped</td>
+    </tr>
+    <tr>
       <td><code>ajax:beforeSend</code></td>
       <td>[xhr, settings]</td>
       <td>before the request is sent, aborts if stopped</td>
