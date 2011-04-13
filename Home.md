@@ -1,1 +1,4 @@
-[[https://github.com/rails/jquery-ujs/wiki/_pages]]
+* [Custom events fired during "data-remote" requests](https://github.com/rails/jquery-ujs/wiki/ajax)
+* [[External articles]]
+* [[Unobtrusive scripting support for jQuery]]
+* [[FAQ and tips]]
