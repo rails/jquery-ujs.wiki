@@ -1,4 +1,4 @@
-The test suite for rails.js is written with the JavaScript test framework, [QUnit](http://docs.jquery.com/Qunit), served with a light-weight [Sinatra](http://www.sinatrarb.com/) application to build the test template and back-end responses.
+The test suite for rails.js is written with the JavaScript test framework, [QUnit](http://docs.jquery.com/Qunit), and served with a light-weight [Sinatra](http://www.sinatrarb.com/) application to build the test template and back-end responses.
 
 To start contributing to jquery-ujs, you can follow these steps (assuming you have Ruby installed):
 
