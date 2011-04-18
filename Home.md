@@ -2,3 +2,4 @@
 * [[External articles]]
 * [[Unobtrusive scripting support for jQuery]]
 * [[FAQ and tips]]
+* [[Running Tests and Contributing]]
