@@ -17,4 +17,4 @@ And now we're all on the same page. Here are some additional notes to keep in mi
       |~public
         |~test
 ```
-* Some tests ensure consistent behavior across the major browsers, meaning it is possible for tests to pass in Firefox, but fails in Internet Explorer. If possible, it helps if you can run the test suite in multiple browsers before submitting patches.
+* Some tests ensure consistent behavior across the major browsers, meaning it is possible for tests to pass in Firefox, but fail in Internet Explorer. If possible, it helps if you can run the test suite in multiple browsers before submitting patches.
