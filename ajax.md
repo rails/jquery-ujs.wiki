@@ -36,10 +36,26 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
       <td>[xhr, status]</td>
       <td>after the request has been completed, no matter what outcome</td>
     </tr>
+    <tr>
+      <td><code>ajax:aborted:required</code></td>
+      <td>[elements]</td>
+      <td>when there are blank required fields in a form, submits anyway if stopped</td>
+    </tr>
+    <tr>
+      <td><code>ajax:aborted:file</code></td>
+      <td>[elements]</td>
+      <td>if there are non-blank input:file fields in a form, aborts if stopped</td>
+    </tr>
   </tbody>
 </table>
 
-If you stop `ajax:beforeSend`, the Ajax request will never take place. This event is also useful for adding custom request headers.
+## Stoppable events
+
+If you stop `ajax:before` or `ajax:beforeSend`, the Ajax request will never take place. The `ajax:before` event is also useful for manipulating form data before serialization. The `ajax:beforeSend` event is also useful for adding custom request headers.
+
+If you stop the `ajax:aborted:required` event, the default behavior of aborting the form submission will be canceled, and thus the form will be submitted anyway.
+
+If you stop the `ajax:aborted:file` event, the default behavior of allowing the browser to submit the form via normal means (i.e. non-AJAX submission) will be canceled and the form will not be submitted at all. This is useful for implementing your own AJAX file upload workaround.
 
 ## Example usage
 
