@@ -29,7 +29,7 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
     <tr>
       <td><code>ajax:error</code></td>
       <td>[xhr, status, error]</td>
-      <td>after completion, if the server returned an error</td>
+      <td>after completion, if the server returned an error *</td>
     </tr>
     <tr>
       <td><code>ajax:complete</code></td>
@@ -48,6 +48,8 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
     </tr>
   </tbody>
 </table>
+
+_* Opera is inconsistent in its handling of jQuery ajax error responses, so relying on the values of `xhr.status`, `status`, or `error` in an `ajax:error` callback handler may cause inconsistent behavior in Opera._
 
 ## Stoppable events
 
