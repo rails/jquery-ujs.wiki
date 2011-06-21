@@ -23,7 +23,7 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
     </tr>
     <tr>
       <td><code>ajax:success</code></td>
-      <td>[data, status, xhr]</td>
+      <td>[event, data, status]</td>
       <td>after completion, if the HTTP response was a success</td>
     </tr>
     <tr>
