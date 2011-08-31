@@ -6,5 +6,5 @@ If you really want IE to submit the form, there are [a couple work-arounds](http
 
 ```html
 <input type="hidden" name="find" />
-<input type="submit" name= "find" value= "Find">
+<input type="submit" name="find" value="Find" />
 ```
