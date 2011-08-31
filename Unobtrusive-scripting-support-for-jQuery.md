@@ -6,7 +6,9 @@ Documentation
 
 ### "data-confirm": Confirmation dialogs for links and forms
 
-    <form data-confirm="Are you sure you want to submit?">...</form>
+```html
+<form data-confirm="Are you sure you want to submit?">...</form>
+```
 
 The presence of this attribute indicates that activating a link or submitting a form should be intercepted so the user can be presented a JavaScript `confirm()` dialog containing the text that is the value of the attribute. If the user chooses to cancel, the action doesn't take place.
 
@@ -16,13 +18,16 @@ The default confirmation uses a javascript confirm dialog, but you can customize
 
 ### "data-disable-with": Automatic disabling of submit buttons in forms
 
-    <input type="submit" value="Save" data-disable-with="Saving...">
-
+```html
+<input type="submit" value="Save" data-disable-with="Saving...">
+```
 This attribute indicates that a submit button or an input field should get disabled while the form is submitting. This is to prevent accidental double-clicks from the user, which could result in duplicate HTTP requests that the backend may not detect as such. The value of the attribute is text that will become the new value of the button in its disabled state.
 
 ### "data-method": Links that result in POST, PUT, or DELETE requests
 
-    <a href="..." data-method="delete" rel="nofollow">Delete this entry</a>
+```html
+<a href="..." data-method="delete" rel="nofollow">Delete this entry</a>
+```
 
 Activating hyperlinks (usually by clicking or tapping on them) always results in an HTTP GET request. However, if your application is [RESTful][], some links are in fact actions that change data on the server and must be performed with non-GET requests. This attribute allows marking up such links with an explicit method such as "post", "put" or "delete".
 
@@ -32,9 +37,11 @@ Note for non-Rails backends: because submitting forms with HTTP methods other th
 
 ### "data-remote": Make links and forms submit asynchronously with Ajax
 
+```html
     <form data-remote="true" action="...">
       ...
     </form>
+```
 
 This attribute indicates that the link or form is to be submitted asynchronously; that is, without the page refreshing.
 
@@ -42,9 +49,10 @@ If the backend is configured to return snippets of JavaScript for these requests
 
 ### "data-type": Set Ajax request type for "data-remote" requests
 
+```html
     <form data-remote="true" data-type="json">...</form>
+```
 
 This optional attribute defines the Ajax `dataType` explicitly when performing requests for "data-remote" elements.
-
 
 [RESTful]: http://en.wikipedia.org/wiki/Representational_State_Transfer "Representational State Transfer"
