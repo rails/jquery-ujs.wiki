@@ -64,7 +64,7 @@ If you stop the `ajax:aborted:file` event, the default behavior of allowing the 
 When processing a request failed on the server, it might return the error message as HTML:
 
 ```js
-$('#account_settings').live('ajax:error', function(event, xhr, status) {
+$('#account_settings').on('ajax:error', function(event, xhr, status) {
   // insert the failure message inside the "#account_settings" element
   $(this).append(xhr.responseText)
 });
@@ -73,7 +73,7 @@ $('#account_settings').live('ajax:error', function(event, xhr, status) {
 Set custom HTTP headers just for a specific type of forms:
 
 ```js
-$('form.new_conversation').live('ajax:beforeSend', function(event, xhr, settings) {
+$('form.new_conversation').on('ajax:beforeSend', function(event, xhr, settings) {
   xhr.setRequestHeader('X-Awesome', 'enabled');
 });
 ```
