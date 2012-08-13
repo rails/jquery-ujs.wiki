@@ -6,7 +6,7 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
   <thead>
     <tr>
       <th>event name</th>
-      <th>extra parameters</th>
+      <th>extra parameters *</th>
       <th>when</th>
     </tr>
   </thead>
@@ -29,7 +29,7 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
     <tr>
       <td><code>ajax:error</code></td>
       <td>[xhr, status, error]</td>
-      <td>after completion, if the server returned an error *</td>
+      <td>after completion, if the server returned an error **</td>
     </tr>
     <tr>
       <td><code>ajax:complete</code></td>
@@ -49,7 +49,9 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
   </tbody>
 </table>
 
-_* Opera is inconsistent in its handling of jQuery ajax error responses, so relying on the values of `xhr.status`, `status`, or `error` in an `ajax:error` callback handler may cause inconsistent behavior in Opera._
+_* All handlers bound to jQuery events are always passed the event object as the first argument. Extra parameters denotes the parameters passed *after* the event argument. E.g. if the Extra parameters are listed as `[xhr, settings]`, then to access them, you would define your handler with `function(event, xhr, settings){}`._
+
+_** Opera is inconsistent in its handling of jQuery ajax error responses, so relying on the values of `xhr.status`, `status`, or `error` in an `ajax:error` callback handler may cause inconsistent behavior in Opera._
 
 ## Stoppable events
 
