@@ -16,12 +16,14 @@ The attribute is also allowed on form submit buttons. This allows you to customi
 
 The default confirmation uses a javascript confirm dialog, but you can customize it by listening to the `confirm` event, that is fired just before the confirmation window appears to the user. To cancel this default confirmation, make the confirm handler to return `false`.
 
-### "data-disable-with": Automatic disabling of submit buttons in forms
+### "data-disable-with": Automatic disabling of links and submit buttons in forms
 
 ```html
 <input type="submit" value="Save" data-disable-with="Saving...">
 ```
-This attribute indicates that a submit button or an input field should get disabled while the form is submitting. This is to prevent accidental double-clicks from the user, which could result in duplicate HTTP requests that the backend may not detect as such. The value of the attribute is text that will become the new value of the button in its disabled state.
+This attribute indicates that a submit button, input field should get disabled while the form is submitting. This is to prevent accidental double-clicks from the user, which could result in duplicate HTTP requests that the backend may not detect as such. The value of the attribute is text that will become the new value of the button in its disabled state.
+
+This also works for links with `data-method` attribute.
 
 ### "data-method": Links that result in POST, PUT, or DELETE requests
 
