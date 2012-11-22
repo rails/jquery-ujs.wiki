@@ -28,7 +28,7 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
     </tr>
     <tr>
       <td><code>ajax:error</code></td>
-      <td>[xhr, status, error]</td>
+      <td>[event, xhr, error]</td>
       <td>after completion, if the server returned an error **</td>
     </tr>
     <tr>
