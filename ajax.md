@@ -22,8 +22,13 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
       <td>before the request is sent, aborts if stopped</td>
     </tr>
     <tr>
+      <td><code>ajax:send</code></td>
+      <td>[xhr]</td>
+      <td>when the request is sent</td>
+    </tr>
+    <tr>
       <td><code>ajax:success</code></td>
-      <td><a href="https://github.com/rails/jquery-ujs/blob/master/src/rails.js#L126">[data, status, xhr]</a></td>
+      <td><a href="https://github.com/rails/jquery-ujs/blob/8539e604ecbd34dbdcc1795cc345fbc43f2c256e/src/rails.js#L128">[data, status, xhr]</a></td>
       <td>after completion, if the HTTP response was a success</td>
     </tr>
     <tr>
