@@ -81,7 +81,7 @@ $('#account_settings').on('ajax:error', function(xhr, status, error) {
 Set custom HTTP headers just for a specific type of forms:
 
 ```js
-$('form.new_conversation').on('ajax:beforeSend', function(xhr, settings) {
+$('form.new_conversation').on('ajax:beforeSend', function(event, xhr, settings) {
   xhr.setRequestHeader('X-Awesome', 'enabled');
 });
 ```
