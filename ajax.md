@@ -18,7 +18,7 @@ Forms and links marked with "data-remote" attribute are submitted with `jQuery.a
     </tr>
     <tr>
       <td><code>ajax:beforeSend</code></td>
-      <td>[event, xhr, settings]</td>
+      <td>[xhr, settings]</td>
       <td>before the request is sent, aborts if stopped</td>
     </tr>
     <tr>
@@ -72,7 +72,7 @@ If you stop the `ajax:aborted:file` event, the default behavior of allowing the 
 When processing a request failed on the server, it might return the error message as HTML:
 
 ```js
-$('#account_settings').on('ajax:error', function(xhr, status, error) {
+$('#account_settings').on('ajax:error', function(event, xhr, status, error) {
   // insert the failure message inside the "#account_settings" element
   $(this).append(xhr.responseText)
 });
