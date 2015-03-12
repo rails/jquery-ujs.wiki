@@ -58,3 +58,27 @@ If the backend is configured to return snippets of JavaScript for these requests
 This optional attribute defines the Ajax `dataType` explicitly when performing requests for "data-remote" elements.
 
 [RESTful]: http://en.wikipedia.org/wiki/Representational_State_Transfer "Representational State Transfer"
+
+### "data-url" and "data-remote": Send AJAX request to the given url after change event on element
+
+```html
+<input type="checkbox" name="task" id="task" value="1" data-url="/tasks/1" data-remote="true" data-method="post">
+```
+
+Changing the value of the checkbox (by clicking on it) will create new AJAX POST request to the URL defined in `data-url` with parameters obtained from jQuery `serialize()` method run on the checkbox. 
+
+This can be applied also to any other `input`, `select` or `textarea` elements.
+
+### "data-params": Add additional parameters to the request
+
+```html
+<a data-remote="true" data-method="post" data-params="param1=Hello+server" href="/test">AJAX action with POST request</a>
+```
+
+Activating the link will send AJAX POST request with additional parameter `param1` with value `Hello server`.
+
+You can also use escaped JSON in `data-params`. It is useful when you create links with Rails's `link_to` helper and specifying parameters in a `Hash`.
+
+```html
+<a data-remote="true" data-method="post" data-params="{&quot;param1&quot;:&quot;Hello server&quot;}" href="/test">AJAX action with POST request</a>
+```
