@@ -15,4 +15,4 @@ By default, browsers do not allow files to be uploaded via AJAX. As a result, if
  The `ajax:aborted:file` event is fired when a file-type input is detected with a non-blank value.
  
  Third-party tools can use this hook to detect when an AJAX file upload is attempted, and then use
- techniques like the iframe method to upload the file instead. One of those tools is [[Remotipart](https://os.alfajango.com/remotipart/).
+ techniques like the iframe method to upload the file instead. One of those tools is [Remotipart](https://os.alfajango.com/remotipart/).
