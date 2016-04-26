@@ -61,7 +61,7 @@ _** Opera is inconsistent in its handling of jQuery ajax error responses, so rel
 
 ## Stoppable events
 
-If you stop `ajax:before` or `ajax:beforeSend`, the Ajax request will never take place. The `ajax:before` event is also useful for manipulating form data before serialization. The `ajax:beforeSend` event is also useful for adding custom request headers.
+If you stop `ajax:before` or `ajax:beforeSend` by returning `false` from the handler method, the Ajax request will never take place. The `ajax:before` event is also useful for manipulating form data before serialization. The `ajax:beforeSend` event is also useful for adding custom request headers.
 
 If you stop the `ajax:aborted:required` event, the default behavior of aborting the form submission will be canceled, and thus the form will be submitted anyway.
 
