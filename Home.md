@@ -3,4 +3,3 @@
 * [[External articles]]
 * [[FAQ and tips]]
 * [[Running Tests and Contributing]]
-* [[Asynchronous call to confirm]]
