@@ -1,4 +1,4 @@
-By default, browsers do not allow files to be uploaded via AJAX. As a result, if there are any non-blank file fields in the remote form, this adapter aborts the AJAX submission and allows the form to submit through standard means.
+By default, old browsers do not allow files to be uploaded via AJAX([lastest versions](https://caniuse.com/#search=formdata) support). As a result, if there are any non-blank file fields in the remote form, this adapter aborts the AJAX submission and allows the form to submit through standard means.
  
  The `ajax:aborted:file` event allows you to bind your own handler to process the form submission however you wish.
  
