@@ -3,3 +3,4 @@
 * [[External articles]]
 * [[FAQ and tips]]
 * [[Running Tests and Contributing]]
+* [[How to trigger a form submit from code]]
