@@ -1,13 +1,18 @@
 ## `data-*` Attributes
-* [`data-confirm`](#data-confirm-confirmation-dialogs-for-links-and-forms) - Confirmation dialogs for links and forms
-* [`data-disable-with`](#data-disable-with-automatic-disabling-of-links-and-submit-buttons-in-forms): Automatic disabling of links and submit buttons in forms
-* [`data-method`](#data-method-links-that-result-in-post-put-or-delete-requests) - Links that result in POST, PUT, or DELETE requests
-* [`data-remote`](#data-remote-make-links-and-forms-submit-asynchronously-with-ajax) -  Make links and forms submit asynchronously with Ajax
-* [`data-url` (with `data-remote`)](#data-url-with-data-remote-send-ajax-request-to-the-given-url-after-change-event-on-element) - Send AJAX request to the given url after change event on element
-* [`data-type`](#data-type-set-ajax-request-type-for-data-remote-requests) - Set Ajax request type for "data-remote" requests
-* [`data-params`](#data-params-add-additional-parameters-to-the-request) - Add additional parameters to the request
+* [`data-confirm`](#data-confirm) - Confirmation dialogs for links and forms
+* [`data-disable-with`](#data-disable-with) - Automatic disabling of links and submit buttons in forms
+* [`data-method`](#data-method) - Links that result in POST, PUT, or DELETE requests
+* [`data-remote`](#data-remote) -  Make links and forms submit asynchronously with Ajax
+* [`data-type`](#data-type) - Set Ajax request type, for `data-remote` requests
+* [`data-params`](#data-params) - Add additional parameters to the request, for `data-remote` requests
+* [`data-url`](#data-url) - Send AJAX request to the given url after change event on element, for `data-remote` requests
 
-### "data-confirm": Confirmation dialogs for links and forms
+
+***
+
+
+### `data-confirm`
+**Confirmation dialogs for links and forms**
 
 ```html
 <form data-confirm="Are you sure you want to submit?">...</form>
@@ -19,7 +24,10 @@ The attribute is also allowed on form submit buttons. This allows you to customi
 
 The default confirmation uses a javascript confirm dialog, but you can customize it by listening to the `confirm` event, that is fired just before the confirmation window appears to the user. To cancel this default confirmation, make the confirm handler to return `false`.
 
-### "data-disable-with": Automatic disabling of links and submit buttons in forms
+***
+
+### `data-disable-with`
+**Automatic disabling of links and submit buttons in forms**
 
 ```html
 <input type="submit" value="Save" data-disable-with="Saving...">
@@ -28,7 +36,8 @@ This attribute indicates that a submit button, input field should get disabled w
 
 This also works for links with `data-method` attribute.
 
-### "data-method": Links that result in POST, PUT, or DELETE requests
+### `data-method`
+**Links that result in POST, PUT, or DELETE requests**
 
 ```html
 <a href="..." data-method="delete" rel="nofollow">Delete this entry</a>
@@ -40,7 +49,8 @@ The way it works is that, when the link is activated, it constructs a hidden for
 
 Note for non-Rails backends: because submitting forms with HTTP methods other than GET and POST isn't widely supported across browsers, all other HTTP methods are actually sent over POST with the intended method indicated in the "_method" parameter. Rails framework automatically detects and compensates for this.
 
-### "data-remote": Make links and forms submit asynchronously with Ajax
+### `data-remote` 
+**Make links and forms submit asynchronously with Ajax**
 
 ```html
     <form data-remote="true" action="...">
@@ -52,18 +62,9 @@ This attribute indicates that the link or form is to be submitted asynchronously
 
 If the backend is configured to return snippets of JavaScript for these requests, those snippets will get executed on the page once requests are completed. Alternatively, you can handle the [[published custom events|ajax]] to hook into the lifecycle of the Ajax request.
 
-### "data-url" (with "data-remote"): Send AJAX request to the given url after change event on element
 
-```html
-<input type="checkbox" name="task" id="task" value="1" data-url="/tasks/1" data-remote="true" data-method="post">
-```
-
-Changing the value of the checkbox (by clicking on it) will create new AJAX POST request to the URL defined in `data-url` with parameters obtained from jQuery `serialize()` method run on the checkbox. 
-
-This can be applied also to any other `input`, `select` or `textarea` elements.
-
-
-### "data-type": Set Ajax request type for "data-remote" requests
+### `data-type`
+**Set Ajax request type, for `data-remote` requests**
 
 ```html
     <form data-remote="true" data-type="json">...</form>
@@ -73,7 +74,8 @@ This optional attribute defines the Ajax `dataType` explicitly when performing r
 
 [RESTful]: http://en.wikipedia.org/wiki/Representational_State_Transfer "Representational State Transfer"
 
-### "data-params": Add additional parameters to the request
+### `data-params`
+**Add additional parameters to the request, for `data-remote` requests**
 
 ```html
 <a data-remote="true" data-method="post" data-params="param1=Hello+server" href="/test">AJAX action with POST request</a>
@@ -86,3 +88,14 @@ You can also use escaped JSON in `data-params`. It is useful when you create lin
 ```html
 <a data-remote="true" data-method="post" data-params="{&quot;param1&quot;:&quot;Hello server&quot;}" href="/test">AJAX action with POST request</a>
 ```
+
+### `data-url`
+**Send AJAX request to the given url after change event on element, for `data-remote` requests**
+
+```html
+<input type="checkbox" name="task" id="task" value="1" data-url="/tasks/1" data-remote="true" data-method="post">
+```
+
+Changing the value of the checkbox (by clicking on it) will create new AJAX POST request to the URL defined in `data-url` with parameters obtained from jQuery `serialize()` method run on the checkbox. 
+
+This can be applied also to any other `input`, `select` or `textarea` elements.
