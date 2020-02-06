@@ -2,11 +2,11 @@
 * [`data-confirm`](#data-confirm-confirmation-dialogs-for-links-and-forms) - Confirmation dialogs for links and forms
 * [`data-method`](#data-disable-with-automatic-disabling-of-links-and-submit-buttons-in-forms) - Links that result in POST, PUT, or DELETE requests
 * [`data-remote`](#data-remote-make-links-and-forms-submit-asynchronously-with-ajax) -  Make links and forms submit asynchronously with Ajax
-* [`data-url` (with `data-remote`)](data-url-with-data-remote-send-ajax-request-to-the-given-url-after-change-event-on-element) - Send AJAX request to the given url after change event on element
+* [`data-url` (with `data-remote`)](#data-url-with-data-remote-send-ajax-request-to-the-given-url-after-change-event-on-element) - Send AJAX request to the given url after change event on element
 * [`data-type`](#data-type-set-ajax-request-type-for-data-remote-requests) - Set Ajax request type for "data-remote" requests
 * [`data-params`](#data-params-add-additional-parameters-to-the-request) - Add additional parameters to the request
 
-### "data-confirm" - Confirmation dialogs for links and forms
+### "data-confirm": Confirmation dialogs for links and forms
 
 ```html
 <form data-confirm="Are you sure you want to submit?">...</form>
