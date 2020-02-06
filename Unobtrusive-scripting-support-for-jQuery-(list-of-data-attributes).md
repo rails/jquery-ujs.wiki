@@ -1,6 +1,7 @@
 ## `data-*` Attributes
 * [`data-confirm`](#data-confirm-confirmation-dialogs-for-links-and-forms) - Confirmation dialogs for links and forms
-* [`data-method`](#data-disable-with-automatic-disabling-of-links-and-submit-buttons-in-forms) - Links that result in POST, PUT, or DELETE requests
+* [`data-disable-with`](#data-disable-with-automatic-disabling-of-links-and-submit-buttons-in-forms): Automatic disabling of links and submit buttons in forms
+* [`data-method`](#data-method-links-that-result-in-post-put-or-delete-requests) - Links that result in POST, PUT, or DELETE requests
 * [`data-remote`](#data-remote-make-links-and-forms-submit-asynchronously-with-ajax) -  Make links and forms submit asynchronously with Ajax
 * [`data-url` (with `data-remote`)](#data-url-with-data-remote-send-ajax-request-to-the-given-url-after-change-event-on-element) - Send AJAX request to the given url after change event on element
 * [`data-type`](#data-type-set-ajax-request-type-for-data-remote-requests) - Set Ajax request type for "data-remote" requests
