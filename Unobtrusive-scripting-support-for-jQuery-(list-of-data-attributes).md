@@ -1,10 +1,12 @@
-Unobtrusive scripting support for jQuery
-========================================
+## `data-*` Attributes
+* [`data-confirm`](#data-confirm-confirmation-dialogs-for-links-and-forms) - Confirmation dialogs for links and forms
+* [`data-method`](#data-disable-with-automatic-disabling-of-links-and-submit-buttons-in-forms) - Links that result in POST, PUT, or DELETE requests
+* [`data-remote`](#data-remote-make-links-and-forms-submit-asynchronously-with-ajax) -  Make links and forms submit asynchronously with Ajax
+* [`data-url` (with `data-remote`)](data-url-with-data-remote-send-ajax-request-to-the-given-url-after-change-event-on-element) - Send AJAX request to the given url after change event on element
+* [`data-type`](#data-type-set-ajax-request-type-for-data-remote-requests) - Set Ajax request type for "data-remote" requests
+* [`data-params`](#data-params-add-additional-parameters-to-the-request) - Add additional parameters to the request
 
-Documentation
--------------
-
-### "data-confirm": Confirmation dialogs for links and forms
+### "data-confirm" - Confirmation dialogs for links and forms
 
 ```html
 <form data-confirm="Are you sure you want to submit?">...</form>
@@ -49,6 +51,17 @@ This attribute indicates that the link or form is to be submitted asynchronously
 
 If the backend is configured to return snippets of JavaScript for these requests, those snippets will get executed on the page once requests are completed. Alternatively, you can handle the [[published custom events|ajax]] to hook into the lifecycle of the Ajax request.
 
+### "data-url" (with "data-remote"): Send AJAX request to the given url after change event on element
+
+```html
+<input type="checkbox" name="task" id="task" value="1" data-url="/tasks/1" data-remote="true" data-method="post">
+```
+
+Changing the value of the checkbox (by clicking on it) will create new AJAX POST request to the URL defined in `data-url` with parameters obtained from jQuery `serialize()` method run on the checkbox. 
+
+This can be applied also to any other `input`, `select` or `textarea` elements.
+
+
 ### "data-type": Set Ajax request type for "data-remote" requests
 
 ```html
@@ -58,16 +71,6 @@ If the backend is configured to return snippets of JavaScript for these requests
 This optional attribute defines the Ajax `dataType` explicitly when performing requests for "data-remote" elements.
 
 [RESTful]: http://en.wikipedia.org/wiki/Representational_State_Transfer "Representational State Transfer"
-
-### "data-url" and "data-remote": Send AJAX request to the given url after change event on element
-
-```html
-<input type="checkbox" name="task" id="task" value="1" data-url="/tasks/1" data-remote="true" data-method="post">
-```
-
-Changing the value of the checkbox (by clicking on it) will create new AJAX POST request to the URL defined in `data-url` with parameters obtained from jQuery `serialize()` method run on the checkbox. 
-
-This can be applied also to any other `input`, `select` or `textarea` elements.
 
 ### "data-params": Add additional parameters to the request
 
