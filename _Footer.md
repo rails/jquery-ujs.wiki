@@ -1,1 +1,1 @@
- where are these located? "[Download jQuery][jquery] and ["rails.js"][adapter] "
+ where are these located? "[Download jQuery][jquery] and ["rails.js"][adapter] " These are quoted but WHAT VERSION of jQuery???? and Where is "rails.js" adapter??? what VERSION of "rails.js" adapter??? Please be precise.
