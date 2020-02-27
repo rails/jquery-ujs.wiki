@@ -1,1 +1,1 @@
- 
+ where are these located? "[Download jQuery][jquery] and ["rails.js"][adapter] "
