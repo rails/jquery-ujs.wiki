@@ -1,2 +1,0 @@
- where are these located? "[Download jQuery][jquery] and ["rails.js"][adapter] " These are quoted but WHAT VERSION of jQuery???? and Where is "rails.js" adapter??? what VERSION of "rails.js" adapter??? Please be precise.
-Another question, This is documentation for jquery ujs. On rails 5 there's something called rails ujs does it fire the same events??
