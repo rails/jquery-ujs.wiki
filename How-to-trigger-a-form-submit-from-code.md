@@ -8,7 +8,7 @@ form.dispatchEvent(new Event('submit', {bubbles: true}));
 // you can specify more options in `Event()` for reliability across different browsers.
 ```
 
-Or use just use a convenient wrapper provided by rails-ujs.js:
+Or use a convenient wrapper provided by rails-ujs.js:
 
 ```
 form = document.querySelector('form');
