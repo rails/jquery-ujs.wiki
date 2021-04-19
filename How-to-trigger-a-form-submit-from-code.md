@@ -15,4 +15,12 @@ form = document.querySelector('form');
 Rails.fire(form, 'submit');
 ```
 
+Write
+```
+import Rails from '@rails/ujs';
+Rails.start();
+```
+If you don't know where the `Rails` constant comes from.
+
+
 See https://github.com/rails/rails/issues/29546
