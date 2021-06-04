@@ -2,7 +2,7 @@ It turns out that .submit() is unreliable to use. See MDN's documentation of sub
 
 As far as using Web API, It's better to use the more recent dispatchEvent(), e.g.
 
-```
+```js
 form = document.querySelector('form');
 form.dispatchEvent(new Event('submit', {bubbles: true})); 
 // you can specify more options in `Event()` for reliability across different browsers.
@@ -10,13 +10,13 @@ form.dispatchEvent(new Event('submit', {bubbles: true}));
 
 Or use a convenient wrapper provided by rails-ujs.js:
 
-```
+```js
 form = document.querySelector('form');
 Rails.fire(form, 'submit');
 ```
 
 Write
-```
+```js
 import Rails from '@rails/ujs';
 Rails.start();
 ```
