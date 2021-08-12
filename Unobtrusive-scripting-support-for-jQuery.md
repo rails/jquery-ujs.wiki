@@ -1,1 +1,1 @@
-asasa
+# ↳ [Redirect: Unobtrusive scripting support for jQuery (list of data attributes)](https://github.com/rails/jquery-ujs/wiki/Unobtrusive-scripting-support-for-jQuery-(list-of-data-attributes))
